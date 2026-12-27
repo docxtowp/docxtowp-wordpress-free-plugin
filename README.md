@@ -43,13 +43,16 @@ DocxToWP reads the `.docx` file itself instead of the clipboard. Each heading, p
 - **Heading detection in any Word language** (Heading 1, Überschrift 1, Titre 1…) and custom heading styles. The first heading becomes the post title.
 - **Images** are extracted and uploaded to the Media Library. Pick a featured image from your computer or the Media Library.
 - **Embeds from 17 sites, 9 of them social networks.** A link on its own line becomes the video, track, design or post itself: YouTube, Vimeo, Dailymotion, TED, Spotify, SoundCloud, Mixcloud, Canva, and posts from X, Instagram, Facebook, LinkedIn, Threads, TikTok, Bluesky, Reddit and Pinterest. A link inside a sentence stays a link.
+- **FAQ schema.** An FAQs section in the document becomes FAQPage structured data that search engines and AI assistants can read. The questions stay on the page as you wrote them.
+- **Post templates.** Pick one of your theme's templates for the post before you save it.
+- **Block preview.** See the document as blocks, in your theme's editor styles, before anything is saved.
 - **Posts, pages and custom post types,** with status (draft, publish, schedule or private), author, categories and tags.
 - **Import SEO check:** a score out of 10 after every import (title and meta description length, slug, focus keyphrase, headings, image alt text, internal links, indexability), with what to fix.
 - **No upload cap.** One document at a time, as many times as you like.
 
 ### DocxToWP Pro
 
-- **Bulk import** of up to 100 documents (.docx or .md) per run, with a review step and one-click undo.
+- **Bulk import** of up to 100 documents (.docx or .md) per run, with a review step, one post template for the whole batch, and one-click undo.
 - **Drip publishing:** schedule a batch across days, weeks or months, with per-document dates and weekday rules.
 - **Yoast SEO and Rank Math fields** (SEO title, meta description, focus keyphrase), with templates for a whole batch.
 - **AI SEO block:** the SEO suggestions ChatGPT, Claude or Gemini write at the end of an article (keyphrase, SEO title, meta description, slug, alt text, category, tags) go into the SEO fields, not into the post.
@@ -65,37 +68,35 @@ DocxToWP reads the `.docx` file itself instead of the clipboard. Each heading, p
 
 ## What's new
 
-### DocxToWP Pro 1.6.9: More Embeds
-<sub>Released December 22, 2026</sub>
+### DocxToWP Pro 1.6.11: Post Templates and Block Preview
+<sub>Released December 26, 2026</sub>
 
-Videos, music, designs and social posts from 17 sites become embeds, 9 of them social networks.
+Pick the theme template a post uses before you import it, and see the post as blocks on the preview screen.
 
-- **17 sites:** YouTube, Vimeo, Dailymotion and TED videos, Spotify, SoundCloud and Mixcloud audio, Canva designs, and posts from X, Instagram, Facebook, LinkedIn, Threads, TikTok, Bluesky, Reddit and Pinterest.
-- **Instagram, Threads, Facebook and LinkedIn** have no built-in WordPress embed, so DocxToWP draws each one, with a plain link if the site's script is blocked. Share links from the Facebook and Reddit apps, x.com links and links with tracking codes all work.
-- **Elementor layouts:** a Dailymotion link becomes a Video widget, and other embeds go into a Text Editor widget.
-- **Fixed:** Markdown files get embeds too, and a video saved from the preview screen no longer opens as a Classic block.
+- **Post templates:** a Template menu lists what your theme offers for the chosen post type, in classic and block themes.
+- **Bulk Import:** give every document in a run the same template. A post you update keeps its own unless you pick another.
+- **Block preview:** a tab next to the editor shows the blocks the post will be saved as, with your theme's editor styles and your latest edits.
+- **Fixed:** edits made in the editor's Text tab could be lost if you published without going back to Visual first.
 
-Pro 1.6.8 (20 December) added footnote pop-ups.
+Pro 1.6.10 (24 December) added FAQ schema from an FAQs section in the document.
 
 **[See the full Pro changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog)**
 
-### DocxToWP (free) 1.5.9: More Embeds
-<sub>Released December 22, 2026</sub>
+### DocxToWP (free) 1.5.11: Post Templates and Block Preview
+<sub>Released December 26, 2026</sub>
 
-- **Embeds from 17 sites,** including posts from X, Instagram, Facebook and LinkedIn, all in the free plugin. A link inside a sentence stays a link.
-- **Fixed:** Markdown files get embeds too, and a video saved from the preview screen no longer opens as a Classic block.
+- **Post templates and the Block preview tab,** the same as in Pro for one document at a time, with the same Text tab fix.
 
-Free 1.5.8 (20 December) added footnote pop-ups.
+Free 1.5.10 (24 December) added FAQ schema from an FAQs section in the document.
 
-**[See the full free plugin changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog#free-1.5.9)**
+**[See the full free plugin changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog#free-1.5.11)**
 
 ### Roadmap
 
 | Planned | Free | Pro | Feature |
 |---|---|---|---|
-| 25 Dec 2026 | 1.5.10 | 1.6.10 | **FAQ schema:** an FAQs section in your document becomes FAQPage structured data |
-| 28 Dec 2026 | | 1.6.11 | **SEOPress and AIOSEO** fields, and image links downloaded into the Media Library |
-| 1 Jan 2027 | 1.5.11 | 1.6.12 | **Post templates and Block preview:** pick your theme's template at import, and see the post as blocks |
+| 28 Dec 2026 | | 1.6.12 | **Custom fields and ACF:** a line such as `Price: 49` fills the custom field you matched it to |
+| 1 Jan 2027 | | 1.6.13 | **SEOPress and AIOSEO** fields, and image links downloaded into the Media Library |
 | 8 Jan 2027 | | 1.7.0 | **WP-CLI:** `wp docxtowp import`, `bulk` (with a dry run) and `repair` |
 | 15 Jan 2027 | | 1.7.1 | **Linked documents:** posts stay in sync with their Google Doc; changes wait for your approval |
 | 22 Jan 2027 | | 1.7.2 | **Divi layouts,** Divi 5 first |
@@ -197,6 +198,7 @@ Guides: [Connect Claude to WordPress with MCP](https://docxtowp.com/blog/connect
 | Gutenberg blocks, tables, footnotes, images, videos | ✅ | ✅ |
 | Posts, pages and custom post types | ✅ | ✅ |
 | Import SEO check (score out of 10) | ✅ | ✅ |
+| FAQ schema from an FAQs section | ✅ | ✅ |
 | Documents per import | 1 | up to 100 |
 | Drip scheduling | | ✅ |
 | Yoast SEO / Rank Math fields and batch templates | | ✅ |
@@ -258,6 +260,7 @@ All tools: [docxtowp.com/free-tools](https://docxtowp.com/free-tools?utm_source=
 
 ## Recent guides from the blog
 
+- [How to Add FAQ Schema in WordPress from a Word Document](https://docxtowp.com/blog/faq-schema-wordpress-from-word?utm_source=github&utm_medium=readme&utm_campaign=blog)
 - [How to Convert Word to Gutenberg Blocks Without a Plugin](https://docxtowp.com/blog/word-to-gutenberg-blocks-without-plugin?utm_source=github&utm_medium=readme&utm_campaign=blog)
 - [How to Remove Word Formatting From WordPress Posts](https://docxtowp.com/blog/remove-word-formatting-wordpress?utm_source=github&utm_medium=readme&utm_campaign=blog)
 - [How to Convert Word to Markdown: 5 Free Ways Compared](https://docxtowp.com/blog/convert-word-to-markdown?utm_source=github&utm_medium=readme&utm_campaign=blog)
