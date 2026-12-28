@@ -56,6 +56,7 @@ DocxToWP reads the `.docx` file itself instead of the clipboard. Each heading, p
 - **Drip publishing:** schedule a batch across days, weeks or months, with per-document dates and weekday rules.
 - **Yoast SEO and Rank Math fields** (SEO title, meta description, focus keyphrase), with templates for a whole batch.
 - **AI SEO block:** the SEO suggestions ChatGPT, Claude or Gemini write at the end of an article (keyphrase, SEO title, meta description, slug, alt text, category, tags) go into the SEO fields, not into the post.
+- **Custom fields and ACF:** a line such as `Price: 49` in the document fills the WordPress custom field or ACF field you matched it to.
 - **Featured images matched by filename** (`chapter-01.jpg` pairs with `chapter-01.docx`).
 - **Elementor layout import:** editable Elementor containers and widgets instead of one Text Editor widget.
 - **WebP optimisation at import,** only when the WebP is smaller, with originals kept.
@@ -68,35 +69,37 @@ DocxToWP reads the `.docx` file itself instead of the clipboard. Each heading, p
 
 ## What's new
 
-### DocxToWP Pro 1.6.11: Post Templates and Block Preview
-<sub>Released December 26, 2026</sub>
+### DocxToWP Pro 1.6.12: Custom Fields and ACF
+<sub>Released December 28, 2026</sub>
 
-Pick the theme template a post uses before you import it, and see the post as blocks on the preview screen.
+Fill custom fields from your document, in WordPress or in Advanced Custom Fields (ACF).
 
-- **Post templates:** a Template menu lists what your theme offers for the chosen post type, in classic and block themes.
-- **Bulk Import:** give every document in a run the same template. A post you update keeps its own unless you pick another.
-- **Block preview:** a tab next to the editor shows the blocks the post will be saved as, with your theme's editor styles and your latest edits.
-- **Fixed:** edits made in the editor's Text tab could be lost if you published without going back to Visual first.
+- **Match a name once:** after that, a line such as `Price: 49` in Word or Google Docs, or front matter in Markdown, fills the field and is left out of the post.
+- **Check first:** the preview screen shows each value. One that does not fit its field is not saved, and you are told.
+- **Bulk Import:** each document fills its own fields.
+- **Fixed:** with the free plugin active as well, the Licence, Settings, Bulk Import and Preview screens did not open.
 
-Pro 1.6.10 (24 December) added FAQ schema from an FAQs section in the document.
+Pro 1.6.11 (26 December) added post templates and the Block preview tab.
 
 **[See the full Pro changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog)**
 
-### DocxToWP (free) 1.5.11: Post Templates and Block Preview
-<sub>Released December 26, 2026</sub>
+### DocxToWP (free) 1.5.12: Ready for the Google Docs Add-on
+<sub>Released December 28, 2026</sub>
 
-- **Post templates and the Block preview tab,** the same as in Pro for one document at a time, with the same Text tab fix.
+- **Ready for the coming Google Docs add-on:** the import screen can open with your doc's link filled in. The add-on is not out yet.
+- **Google Docs tabs:** a note says that all tabs in a doc are imported into one post.
+- **Fixed:** a picture on its own in a heading style is now a normal picture, not a heading with no words.
 
-Free 1.5.10 (24 December) added FAQ schema from an FAQs section in the document.
+Free 1.5.11 (26 December) added post templates and the Block preview tab.
 
-**[See the full free plugin changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog#free-1.5.11)**
+**[See the full free plugin changelog →](https://docxtowp.com/changelog?utm_source=github&utm_medium=readme&utm_campaign=changelog#free-1.5.12)**
 
 ### Roadmap
 
 | Planned | Free | Pro | Feature |
 |---|---|---|---|
-| 28 Dec 2026 | | 1.6.12 | **Custom fields and ACF:** a line such as `Price: 49` fills the custom field you matched it to |
-| 1 Jan 2027 | | 1.6.13 | **SEOPress and AIOSEO** fields, and image links downloaded into the Media Library |
+| 1 Jan 2027 | | 1.6.13 | **Ready for the Google Docs add-on:** the import screen can open with your doc's link filled in, as in free 1.5.12 |
+| 5 Jan 2027 | 1.5.13 | 1.6.14 | **Image links** downloaded into the Media Library. In Pro, also **SEOPress, AIOSEO, SiteSEO and SureRank** fields |
 | 8 Jan 2027 | | 1.7.0 | **WP-CLI:** `wp docxtowp import`, `bulk` (with a dry run) and `repair` |
 | 15 Jan 2027 | | 1.7.1 | **Linked documents:** posts stay in sync with their Google Doc; changes wait for your approval |
 | 22 Jan 2027 | | 1.7.2 | **Divi layouts,** Divi 5 first |
