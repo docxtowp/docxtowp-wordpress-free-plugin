@@ -69,6 +69,13 @@ DocxToWP reads the `.docx` file itself instead of the clipboard. Each heading, p
 
 ## What's new
 
+### DocxToWP Pro 1.6.13: Ready for the Google Docs Add-on
+<sub>Released January 1, 2027</sub>
+
+- **Ready for the coming Google Docs add-on:** the Upload Document screen can open with your doc's link filled in, as in free 1.5.12. Nothing is imported until you click Convert & Preview. The add-on is not out yet.
+- **Google Docs tabs:** a note says that all tabs in a doc are imported into one post.
+- **Fixed:** a picture on its own in a heading style is now a normal picture, not a heading with no words.
+
 ### DocxToWP Pro 1.6.12: Custom Fields and ACF
 <sub>Released December 28, 2026</sub>
 
@@ -98,7 +105,6 @@ Free 1.5.11 (26 December) added post templates and the Block preview tab.
 
 | Planned | Free | Pro | Feature |
 |---|---|---|---|
-| 1 Jan 2027 | | 1.6.13 | **Ready for the Google Docs add-on:** the import screen can open with your doc's link filled in, as in free 1.5.12 |
 | 5 Jan 2027 | 1.5.13 | 1.6.14 | **Image links** downloaded into the Media Library. In Pro, also **SEOPress, AIOSEO, SiteSEO and SureRank** fields |
 | 8 Jan 2027 | | 1.7.0 | **WP-CLI:** `wp docxtowp import`, `bulk` (with a dry run) and `repair` |
 | 15 Jan 2027 | | 1.7.1 | **Linked documents:** posts stay in sync with their Google Doc; changes wait for your approval |
